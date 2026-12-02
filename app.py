@@ -130,7 +130,7 @@ def logout():
 
     return response
 
-@app.route("/bankinfo/")
+@app.route("/bankinfo", strict_slashes=False)
 @require_auth
 def bankinfo():
     username = request.current_user
