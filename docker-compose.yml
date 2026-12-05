@@ -1,0 +1,20 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    environment:
+      JWT_SECRET_KEY: local-demo-secret-key
+    volumes:
+      - ./dummy_bank.db:/app/dummy_bank.db
+    expose:
+      - "5000"
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
