@@ -56,6 +56,7 @@ http://localhost
 The application should now be available.
 
 You can test the program by using the following usernames and passwords
+```
 1.
    Username: SamwiseTheBrave
    Password: 4myOldGaff3r!
@@ -65,7 +66,7 @@ You can test the program by using the following usernames and passwords
 3.
    Username: TheWhiteWizard
    Password: Fo0lOf4T0ok!
-
+```
 
 ## Step 4: Stopping the Application
 
