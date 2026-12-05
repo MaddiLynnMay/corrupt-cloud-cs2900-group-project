@@ -16,6 +16,7 @@ This is the recommended way to run the project. You do not need to set up separa
 Docker Desktop includes Docker Compose. On Linux, make sure Docker Engine and the Docker Compose plugin are installed.
 
 ## Step 1: Download the Project
+Open up your computer's terminal/command line interface
 
 Clone the repository:
 
@@ -53,6 +54,18 @@ http://localhost
 ```
 
 The application should now be available.
+
+You can test the program by using the following usernames and passwords
+1.
+   Username: SamwiseTheBrave
+   Password: 4myOldGaff3r!
+2.
+   Username: IsildursHeir
+   Password: Uh4vMySw0rd
+3.
+   Username: TheWhiteWizard
+   Password: Fo0lOf4T0ok!
+
 
 ## Step 4: Stopping the Application
 
